@@ -1,4 +1,12 @@
-import { useState } from "react";
+import "./App.css";
+import { PokemonCard } from "./components/PokemonCard";
+
+function App() {
+	return <PokemonCard />;
+}
+export default App;
+
+/*import { useState } from "react";
 import viteLogo from "/vite.svg";
 import reactLogo from "./assets/react.svg";
 import "./App.css";
@@ -18,10 +26,8 @@ function App() {
 				name="Virgile"
 				avatarUrl="https://media.licdn.com/dms/image/v2/D4E03AQGC_Kz_qG0O3g/profile-displayphoto-scale_400_400/B4EZlNpTeoKYAg-/0/1757944301143?e=1763596800&v=beta&t=T90D2sUuh8XS8bnVlbQRjVurA62edQYMKBLWDw3qhCE"
 				age={29}
-				backgroundColor="cyan"
+				backgroundColor=""
 			/>
 		</>
 	);
-}
-
-export default App;
+}*/
